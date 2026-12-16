@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tanisha Soni — Software Development &amp; Site Reliability Engineer</title>
+  <meta name="description" content="Tanisha Soni — Site Reliability & Software Development Engineer working on AWS, Terraform, observability automation, and C++ DSA." />
+
+  <!-- Google Fonts: Plus Jakarta Sans, Instrument Serif & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Soft Ambient Blush Orbs -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+  </div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-mark">
+        <span class="monogram">TS</span>
+        <span class="brand-name">Tanisha Soni</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Stack</a>
+        <a href="#dsa" class="nav-link">C++ &amp; DSA</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <span class="live-clock" id="ist-clock" title="Mumbai Local Time">MUM · IST</span>
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark or Light Mode" title="Switch Theme">
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open Navigation Menu">
+          <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= PERSONA EDITORIAL HERO ================= -->
+    <section id="hero" class="hero-section">
+      <div class="container">
+        <div class="persona-hero-grid">
+          <!-- Left: Bold Prominent Name + Editorial Statement -->
+          <div class="persona-left reveal">
+            <div class="role-kicker">
+              <span class="kicker-dot"></span>
+              <span>Software Development &amp; Site Reliability Engineer</span>
+            </div>
+
+            <h1 class="prominent-name">
+              Tanisha <span class="name-italic">Soni</span>
+            </h1>
+
+            <p class="persona-statement">
+              Building resilient <strong>AWS</strong> cloud reliability for <strong>CNBC</strong> &amp; <strong>MS NOW</strong>, automated observability &amp; alert routing, and <strong>250+ C++</strong> algorithmic solutions.
+            </p>
+
+            <div class="hero-cta-row">
+              <a href="#projects" class="btn btn-primary">
+                <span>View Projects</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+              <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+
+            <div class="persona-meta-row">
+              <div class="meta-cell">
+                <span class="meta-num"><span class="count-up" data-target="250">250</span>+</span>
+                <span class="meta-txt">LeetCode (C++)</span>
+              </div>
+              <div class="meta-divider"></div>
+              <div class="meta-cell">
+                <span class="meta-num">TCS</span>
+                <span class="meta-txt">CNBC &amp; MS NOW SRE</span>
+              </div>
+              <div class="meta-divider"></div>
+              <div class="meta-cell">
+                <span class="meta-num">AWS</span>
+                <span class="meta-txt">Terraform · CI/CD</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Persona Portrait Frame + Interactive SRE / C++ Switcher -->
+          <div class="persona-right reveal" style="--delay: 120ms;">
+            <div class="portrait-wrapper">
+              <!-- Cute Peeking ("Jhankna") SRE Bot perched behind the top ledge -->
+              <div class="peeking-bot" id="peeking-bot" role="button" tabindex="0" aria-label="Cute peeking bot companion - click to say hi" title="Click me!">
+                <div class="bot-bubble" id="bot-bubble">Peeking in! All systems green ✨</div>
+                <svg class="bot-svg" viewBox="0 0 120 82" width="104" height="71" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Antenna -->
+                  <line x1="60" y1="16" x2="60" y2="6" stroke="var(--accent)" stroke-width="3" stroke-linecap="round"/>
+                  <circle cx="60" cy="5" r="4" fill="var(--accent)" class="bot-antenna-tip"/>
+                  <!-- Little Ears -->
+                  <rect x="20" y="34" width="8" height="16" rx="4" fill="var(--accent)"/>
+                  <rect x="92" y="34" width="8" height="16" rx="4" fill="var(--accent)"/>
+                  <!-- Rounded Bot Head -->
+                  <rect x="26" y="16" width="68" height="54" rx="22" fill="var(--bg-card)" stroke="var(--accent)" stroke-width="3"/>
+                  <!-- Visor Screen -->
+                  <rect x="34" y="25" width="52" height="30" rx="14" fill="var(--bg-code)"/>
+                  <!-- Blush Cheeks -->
+                  <ellipse cx="40" cy="48" rx="4.5" ry="2.5" fill="#f497a9" opacity="0.75"/>
+                  <ellipse cx="80" cy="48" rx="4.5" ry="2.5" fill="#f497a9" opacity="0.75"/>
+                  <!-- Cursor-Tracking Cute Eyes -->
+                  <g class="bot-eyes" id="bot-eyes">
+                    <circle cx="48" cy="39" r="5" fill="#f8e8ea"/>
+                    <circle cx="49.5" cy="37.5" r="1.8" fill="var(--accent)"/>
+                    <circle cx="72" cy="39" r="5" fill="#f8e8ea"/>
+                    <circle cx="73.5" cy="37.5" r="1.8" fill="var(--accent)"/>
+                  </g>
+                  <!-- Happy Eyelids for Blink -->
+                  <g class="bot-blink" id="bot-blink" opacity="0">
+                    <path d="M43 39 Q48 34 53 39" stroke="#f8e8ea" stroke-width="2.6" stroke-linecap="round"/>
+                    <path d="M67 39 Q72 34 77 39" stroke="#f8e8ea" stroke-width="2.6" stroke-linecap="round"/>
+                  </g>
+                  <!-- Tiny Cute Smile -->
+                  <path d="M56 46 Q60 49.5 64 46" stroke="#f497a9" stroke-width="2.2" stroke-linecap="round"/>
+                </svg>
+                <!-- Two Tiny Paws Gripping the Top Rim of the Card -->
+                <div class="bot-paws">
+                  <span class="paw"></span>
+                  <span class="paw"></span>
+                </div>
+              </div>
+
+              <div class="portrait-card">
+              <!-- Portrait bundled as photo.jpg -->
+              <img src="photo.jpg" alt="Portrait of Tanisha Soni" class="portrait-img" id="portrait-img" />
+              <div class="portrait-fallback" id="portrait-fallback" aria-hidden="true">
+                <span class="fallback-monogram">TS</span>
+                <span class="fallback-caption">Add <code>photo.jpg</code> in folder</span>
+              </div>
+              <div class="portrait-caption-bar">
+                <div>
+                  <strong>Tanisha Soni</strong>
+                  <span>SRE · Mumbai, India</span>
+                </div>
+                <span class="caption-pill">C++ · AWS</span>
+              </div>
+            </div>
+            </div>
+
+            <!-- Compact Interactive SRE Probe Card -->
+            <div class="mini-probe-card">
+              <div class="probe-top">
+                <span class="probe-title"><span class="pulse-dot" id="sim-dot"></span> Live Observability Probe</span>
+                <button class="probe-btn" id="simulate-alert-btn">Test Alert Flow</button>
+              </div>
+              <p class="probe-status" id="telemetry-log">
+                <span class="log-tag">[NOMINAL]</span> CNBC &amp; MS NOW health checks active · Unified 3rd-party alert view synced.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT & HIGHLIGHTS ================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 // ABOUT</span>
+          <h2 class="section-title">Production Reliability Meets Algorithmic Depth</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card main-bio reveal">
+            <p>
+              I am a <strong>Site Reliability Engineer at Tata Consultancy Services (TCS)</strong> in Mumbai, supporting high-traffic production services for <strong>CNBC</strong> and <strong>MS NOW</strong> digital platforms on AWS and Linux. Beyond triaging live Datadog alerts and Splunk logs, I build and deploy internal automation tools—including automated health-check &amp; email alerting pipelines and a centralized monitoring dashboard consolidating 3rd-party alert streams.
+            </p>
+            <p>
+              Alongside production engineering, I have solved <strong>250+ Data Structures and Algorithms problems in C++ (STL)</strong> on LeetCode—sharpening my problem-solving speed, edge-case handling, and asymptotic optimization for software engineering roles.
+            </p>
+          </div>
+
+          <div class="highlights-grid">
+            <div class="highlight-box reveal" style="--delay: 60ms;">
+              <span class="highlight-icon">☁️</span>
+              <h3>Production SRE</h3>
+              <p>Supporting CNBC &amp; MS NOW digital platforms on AWS &amp; Linux.</p>
+            </div>
+            <div class="highlight-box reveal" style="--delay: 120ms;">
+              <span class="highlight-icon">🤖</span>
+              <h3>Observability Automation</h3>
+              <p>Automated health checks, email alert bots &amp; unified monitoring hub.</p>
+            </div>
+            <div class="highlight-box reveal" style="--delay: 180ms;">
+              <span class="highlight-icon">⚡</span>
+              <h3>250+ LeetCode in C++</h3>
+              <p>Strong command over C++ STL, core patterns &amp; complexity optimization.</p>
+            </div>
+            <div class="highlight-box reveal" style="--delay: 240ms;">
+              <span class="highlight-icon">🎓</span>
+              <h3>B.Tech CSE</h3>
+              <p>Graduated with 7.68 CGPA &amp; Cisco C++ / CCNA certifications.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TECHNICAL SKILLS ================= -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 // TECHNICAL STACK</span>
+          <h2 class="section-title">Skills &amp; Certifications</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal" style="--delay: 40ms;">
+            <div class="skill-card-head">
+              <span class="skill-emoji">💻</span>
+              <h3>Languages &amp; Core CS</h3>
+            </div>
+            <div class="pill-group">
+              <span class="skill-pill featured">C++ (STL)</span>
+              <span class="skill-pill">JavaScript</span>
+              <span class="skill-pill">SQL</span>
+              <span class="skill-pill">Bash / Scripting</span>
+              <span class="skill-pill">Data Structures &amp; Algorithms</span>
+              <span class="skill-pill">Operating Systems</span>
+              <span class="skill-pill">Computer Networks</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal" style="--delay: 100ms;">
+            <div class="skill-card-head">
+              <span class="skill-emoji">🚀</span>
+              <h3>Cloud, IaC &amp; Delivery</h3>
+            </div>
+            <div class="pill-group">
+              <span class="skill-pill">AWS (EC2, S3, RDS, Lambda, VPC)</span>
+              <span class="skill-pill">Security Groups</span>
+              <span class="skill-pill">Terraform</span>
+              <span class="skill-pill">Docker</span>
+              <span class="skill-pill">GitHub Actions</span>
+              <span class="skill-pill">Git &amp; GitOps</span>
+              <span class="skill-pill">Linux</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal" style="--delay: 160ms;">
+            <div class="skill-card-head">
+              <span class="skill-emoji">📊</span>
+              <h3>Observability &amp; Data</h3>
+            </div>
+            <div class="pill-group">
+              <span class="skill-pill">Datadog</span>
+              <span class="skill-pill">Splunk</span>
+              <span class="skill-pill">Alert Automation &amp; Triage</span>
+              <span class="skill-pill">Root-Cause Analysis (RCA)</span>
+              <span class="skill-pill">PostgreSQL (RDS)</span>
+              <span class="skill-pill">Apache Kafka</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal" style="--delay: 220ms;">
+            <div class="skill-card-head">
+              <span class="skill-emoji">🏅</span>
+              <h3>Certifications</h3>
+            </div>
+            <div class="pill-group">
+              <span class="skill-pill">Cisco Programming Essentials in C++</span>
+              <span class="skill-pill">AWS Cloud Foundations &amp; ML</span>
+              <span class="skill-pill">Cisco CCNA 1, 2 &amp; 3</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DSA & LEETCODE SHOWCASE ================= -->
+    <section id="dsa" class="section">
+      <div class="container">
+        <div class="section-header dsa-header reveal">
+          <div>
+            <span class="section-tag">03 // ALGORITHMIC PROBLEM SOLVING</span>
+            <h2 class="section-title">DSA &amp; LeetCode Showcase</h2>
+          </div>
+          <!-- // TODO: Replace href="#" with your actual LeetCode profile URL -->
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline leetcode-btn">
+            <span>View LeetCode Profile</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+          </a>
+        </div>
+
+        <div class="dsa-bento">
+          <div class="bento-stats-row">
+            <div class="bento-card stat-card reveal" style="--delay: 40ms;">
+              <span class="stat-label">PROBLEMS SOLVED</span>
+              <div class="stat-value"><span class="count-up" data-target="250">250</span><span class="stat-plus">+</span></div>
+              <span class="stat-sub">Consistent daily practice</span>
+            </div>
+
+            <div class="bento-card stat-card reveal" style="--delay: 100ms;">
+              <span class="stat-label">ACTIVE FOCUS</span>
+              <!-- // TODO: Update your streak or milestone here if desired -->
+              <div class="stat-value">Daily<span class="stat-plus">⚡</span></div>
+              <span class="stat-sub">Pattern-based mastery</span>
+            </div>
+
+            <div class="bento-card stat-card reveal" style="--delay: 160ms;">
+              <span class="stat-label">PRIMARY LANGUAGE</span>
+              <div class="stat-value">C++ <span class="stat-tag-inline">STL</span></div>
+              <span class="stat-sub">Vectors, Maps, Sets, Heaps</span>
+            </div>
+          </div>
+
+          <div class="bento-lower-grid">
+            <div class="bento-card patterns-card reveal" style="--delay: 80ms;">
+              <div class="bento-card-header">
+                <h3>Core Patterns Mastered</h3>
+                <span class="mono-hint">Click a pattern for complexity notes</span>
+              </div>
+
+              <div class="patterns-grid" id="patterns-grid">
+                <button class="pattern-pill active" data-pattern="arrays">
+                  <span class="p-name">Arrays &amp; Hashing</span>
+                  <span class="p-comp">O(n)</span>
+                </button>
+                <button class="pattern-pill" data-pattern="sliding">
+                  <span class="p-name">Sliding Window</span>
+                  <span class="p-comp">O(n)</span>
+                </button>
+                <button class="pattern-pill" data-pattern="twopointers">
+                  <span class="p-name">Two Pointers</span>
+                  <span class="p-comp">O(n)</span>
+                </button>
+                <button class="pattern-pill" data-pattern="prefix">
+                  <span class="p-name">Prefix Sums</span>
+                  <span class="p-comp">O(1) query</span>
+                </button>
+                <button class="pattern-pill" data-pattern="linkedlist">
+                  <span class="p-name">Linked Lists &amp; Queues</span>
+                  <span class="p-comp">O(1) space</span>
+                </button>
+                <button class="pattern-pill" data-pattern="greedy">
+                  <span class="p-name">Greedy Algorithms</span>
+                  <span class="p-comp">O(n log n)</span>
+                </button>
+                <button class="pattern-pill" data-pattern="dp">
+                  <span class="p-name">Dynamic Programming</span>
+                  <span class="p-comp">Memo / Tab</span>
+                </button>
+              </div>
+
+              <div class="pattern-detail-box" id="pattern-detail">
+                <div class="pattern-detail-top">
+                  <strong id="detail-title">Arrays &amp; Hashing</strong>
+                  <span class="complexity-badge" id="detail-complexity">Time: O(n) | Space: O(n)</span>
+                </div>
+                <p id="detail-desc">
+                  Leveraging <code>std::unordered_map</code> and frequency arrays to eliminate nested loops and achieve constant-time lookups.
+                </p>
+              </div>
+            </div>
+
+            <div class="bento-card approach-card reveal" style="--delay: 140ms;">
+              <div class="bento-card-header">
+                <h3>Clean C++ STL Approach</h3>
+                <div class="mini-tabs">
+                  <button class="mini-tab active" data-snippet="window">Sliding Window</button>
+                  <button class="mini-tab" data-snippet="hash">Hash Map</button>
+                </div>
+              </div>
+
+              <div class="snippet-container">
+                <pre class="snippet-code active" id="snippet-window"><code><span class="c-comment">// Longest Substring Without Repeating Chars</span>
+<span class="c-comment">// Time: O(n) | Space: O(min(n, charset))</span>
+<span class="c-type">int</span> <span class="c-func">lengthOfLongestSubstring</span>(string s) {
+    vector&lt;<span class="c-type">int</span>&gt; lastSeen(<span class="c-num">256</span>, -<span class="c-num">1</span>);
+    <span class="c-type">int</span> maxLen = <span class="c-num">0</span>, left = <span class="c-num">0</span>;
+
+    <span class="c-keyword">for</span> (<span class="c-type">int</span> right = <span class="c-num">0</span>; right &lt; s.size(); ++right) {
+        <span class="c-keyword">if</span> (lastSeen[s[right]] &gt;= left) {
+            left = lastSeen[s[right]] + <span class="c-num">1</span>;
+        }
+        lastSeen[s[right]] = right;
+        maxLen = max(maxLen, right - left + <span class="c-num">1</span>);
+    }
+    <span class="c-keyword">return</span> maxLen;
+}</code></pre>
+
+                <pre class="snippet-code" id="snippet-hash"><code><span class="c-comment">// Subarray Sum Equals K (Prefix Sum + Map)</span>
+<span class="c-comment">// Time: O(n) | Space: O(n)</span>
+<span class="c-type">int</span> <span class="c-func">subarraySum</span>(vector&lt;<span class="c-type">int</span>&gt;&amp; nums, <span class="c-type">int</span> k) {
+    unordered_map&lt;<span class="c-type">int</span>, <span class="c-type">int</span>&gt; freq = {{<span class="c-num">0</span>, <span class="c-num">1</span>}};
+    <span class="c-type">int</span> prefixSum = <span class="c-num">0</span>, count = <span class="c-num">0</span>;
+
+    <span class="c-keyword">for</span> (<span class="c-type">int</span> x : nums) {
+        prefixSum += x;
+        <span class="c-keyword">if</span> (freq.count(prefixSum - k)) {
+            count += freq[prefixSum - k];
+        }
+        freq[prefixSum]++;
+    }
+    <span class="c-keyword">return</span> count;
+}</code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURED PROJECTS ================= -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header projects-header reveal">
+          <div>
+            <span class="section-tag">04 // SELECTED WORK</span>
+            <h2 class="section-title">Featured Engineering Projects</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter Projects">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="sre">SRE &amp; Observability</button>
+            <button class="filter-btn" data-filter="cloud">Cloud &amp; IaC</button>
+            <button class="filter-btn" data-filter="devops">CI/CD &amp; DevOps</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card featured-project reveal" data-category="sre">
+            <div>
+              <div class="project-top">
+                <span class="project-folder">📡 Enterprise SRE · CNBC &amp; MS NOW</span>
+                <span class="internal-badge">Production Internal</span>
+              </div>
+
+              <h3 class="project-title">Unified Observability Hub &amp; Automated Health-Check Suite</h3>
+              <p class="project-desc">
+                <strong>Problem &amp; Solution:</strong> Engineers had to manually poll service uptime and switch across multiple disconnected monitoring tools during incident triage. Engineered and deployed automated health-check &amp; alert-routing bots that continuously verify endpoint availability and dispatch instant email notifications on anomalies—paired with a centralized web dashboard aggregating real-time alerts from multiple 3rd-party monitoring tools into a single pane of glass for CNBC and MS NOW platforms.
+              </p>
+            </div>
+
+            <div class="project-tags">
+              <span>Automation Scripting</span>
+              <span>Datadog &amp; Splunk</span>
+              <span>REST APIs</span>
+              <span>Email Alerting</span>
+              <span>AWS &amp; Linux</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal" style="--delay: 80ms;" data-category="cloud">
+            <div>
+              <div class="project-top">
+                <span class="project-folder">☁️ Infrastructure as Code</span>
+                <div class="project-links">
+                  <!-- // TODO: Add TerraStack GitHub Repo URL -->
+                  <a href="#" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="TerraStack GitHub Repository" title="GitHub Repo">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  </a>
+                  <!-- // TODO: Add TerraStack Live Demo or Architecture Diagram URL -->
+                  <a href="#" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="TerraStack Demo" title="Live / Architecture">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                </div>
+              </div>
+
+              <h3 class="project-title">TerraStack: 3-Tier AWS Architecture</h3>
+              <p class="project-desc">
+                <strong>Problem &amp; Solution:</strong> Manual cloud setups are error-prone and insecure. Provisioned a complete 3-tier stack (React frontend, Node.js backend, PostgreSQL RDS) on AWS using Terraform, enforcing strict VPC public/private subnet isolation so the database is reachable only from the backend tier.
+              </p>
+            </div>
+
+            <div class="project-tags">
+              <span>Terraform</span>
+              <span>AWS VPC</span>
+              <span>EC2 &amp; S3</span>
+              <span>PostgreSQL (RDS)</span>
+              <span>Security Groups</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal" style="--delay: 140ms;" data-category="devops">
+            <div>
+              <div class="project-top">
+                <span class="project-folder">⚙️ Automated Delivery</span>
+                <div class="project-links">
+                  <!-- // TODO: Add AutoDeploy GitHub Repo URL -->
+                  <a href="#" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="AutoDeploy GitHub Repository" title="GitHub Repo">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  </a>
+                  <!-- // TODO: Add AutoDeploy Live Demo URL -->
+                  <a href="#" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="AutoDeploy Demo" title="Live / Workflow">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                </div>
+              </div>
+
+              <h3 class="project-title">AutoDeploy: CI/CD Pipeline on AWS</h3>
+              <p class="project-desc">
+                <strong>Problem &amp; Solution:</strong> Replaced slow, manual server deployments with a zero-touch CI/CD workflow. Engineered a GitHub Actions pipeline that automatically runs automated test suites, builds containerized Docker images, and deploys updates directly to AWS EC2 on every push.
+              </p>
+            </div>
+
+            <div class="project-tags">
+              <span>GitHub Actions</span>
+              <span>Docker</span>
+              <span>AWS EC2</span>
+              <span>CI/CD</span>
+              <span>Linux</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE & EDUCATION TIMELINE ================= -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 // JOURNEY</span>
+          <h2 class="section-title">Experience &amp; Education</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Site Reliability Engineer</h3>
+                  <p class="timeline-org">Tata Consultancy Services (TCS) · Mumbai</p>
+                </div>
+                <span class="timeline-date">May 2026 – Present</span>
+              </div>
+              <p class="timeline-project-tag">Client Project: Versant (CNBC &amp; MS NOW Digital Platforms)</p>
+              <ul class="timeline-list">
+                <li>Maintain day-to-day production reliability for CNBC and MS NOW digital services, tracing incidents across application and infrastructure layers.</li>
+                <li>Engineered and deployed automated health-check &amp; email alerting pipelines alongside a unified web portal consolidating alerts across multiple 3rd-party monitoring tools.</li>
+                <li>Triage live Datadog alerts and analyze Splunk logs to identify root causes of errors and latency bottlenecks, coordinating fixes with engineering teams.</li>
+                <li>Debug host-level issues, validate configurations across AWS and Linux environments, and author RCA runbooks to accelerate future incident resolution.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" style="--delay: 100ms;">
+            <div class="timeline-marker education-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">B.Tech in Computer Science Engineering</h3>
+                  <p class="timeline-org">Gyan Ganga Institute of Technology and Sciences · Jabalpur</p>
+                </div>
+                <span class="timeline-date">2021 – 2025</span>
+              </div>
+              <p class="timeline-grade">CGPA: <strong>7.68 / 10</strong></p>
+              <p class="timeline-note">
+                Built core foundations in Data Structures, Algorithms, Operating Systems, Computer Networks, and Database Management Systems.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT & FOOTER ================= -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-container">
+        <div class="contact-box reveal">
+          <span class="section-tag">06 // GET IN TOUCH</span>
+          <h2 class="section-title">Let’s Build Something Reliable Together</h2>
+          <p class="contact-sub">
+            I’m actively exploring Software Development Engineer (SDE) opportunities where I can contribute strong C++ problem-solving and cloud infrastructure expertise.
+          </p>
+
+          <div class="contact-actions">
+            <button class="contact-pill" id="copy-email-btn" data-copy="tanishasoni16@gmail.com">
+              <span class="contact-icon">✉️</span>
+              <span>tanishasoni16@gmail.com</span>
+              <span class="copy-badge">Copy</span>
+            </button>
+
+            <div class="phone-group">
+              <a href="tel:+919806635595" class="contact-pill phone-link">
+                <span class="contact-icon">📞</span>
+                <span>+91 9806635595</span>
+              </a>
+              <button class="copy-mini-btn" id="copy-phone-btn" data-copy="+919806635595" title="Copy Phone Number" aria-label="Copy Phone Number">
+                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="social-row">
+            <!-- // TODO: Add your GitHub profile URL -->
+            <a href="#" target="_blank" rel="noopener noreferrer" class="social-btn">GitHub</a>
+            <!-- // TODO: Add your LinkedIn profile URL -->
+            <a href="#" target="_blank" rel="noopener noreferrer" class="social-btn">LinkedIn</a>
+            <!-- // TODO: Add your LeetCode profile URL -->
+            <a href="#" target="_blank" rel="noopener noreferrer" class="social-btn">LeetCode</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>Designed &amp; engineered from scratch by <strong>Tanisha Soni</strong></p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite">Copied! ✨</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
